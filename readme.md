@@ -42,11 +42,11 @@
 
     OPERATOR@{ shape: diamond, label: "angka % 2 == 0 "}
 
-    BENAR@{shape : lean-r, label :"TRUE"}
-    SALAH@{shape : lean-r, label :"FALSE"}
+    BENAR@{shape : rect, label :"TRUE"}
+    SALAH@{shape : rect, label :"FALSE"}
 
-    GANJIL@{shape : rect, label :"GANJIL"}
-    GENAP@{shape : rect, label :"GENAP"}
+    GANJIL@{shape : lean-r, label :"GANJIL"}
+    GENAP@{shape : lean-r, label :"GENAP"}
 
     FINISH@{shape : dbl-circ, label: "Finish"}
 
