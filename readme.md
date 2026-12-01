@@ -104,12 +104,8 @@ OPERATOR --> FINISH
 
 ```
 
-
-
 ```
-
 DECLARE angka : INTEGER
-
 START
     INPUT angka
     OUTPUT masukkan angka
