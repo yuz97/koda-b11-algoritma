@@ -109,15 +109,14 @@ OPERATOR --> FINISH
 ```
 
 DECLARE angka : INTEGER
-DECLARE hasil : STRING
 
 START
     INPUT angka
 
     IF angka MOD 2 == 0 THEN
-        hasil "Bilangan Genap"
+        OUTPUT "Bilangan Genap"
     ELSE
-        hasil "Bilangan Ganjil"
+        OUTPUT "Bilangan Ganjil"
     ENDIF
 
 END
