@@ -130,7 +130,8 @@ END
 
 ### Menghitung Luas dan Keliling Lingkaran
 
-```DECLARE r, luas, keliling : REAL
+```
+DECLARE r, luas, keliling : REAL
 
 START
 
