@@ -31,6 +31,14 @@
 10. hasil yang didapatkan merupakan keliling lingkaran
 11. selesai
 
+## Deskriptif
+
+1. Mulai
+2. input angka
+3. input angka modulus 2 sama dengan nol,maka output yg dihasilkan genap
+4. input angka modulus 2 tidak sama dengan nol,maka output yg dihasilkan ganjil
+5. Selesai
+
 ## Flowchart
 
 ```mermaid
