@@ -37,8 +37,8 @@
 
 1. Mulai
 2. masukkan angka
-3. jika angka modulus 2 sama dengan nol,maka output yg dihasilkan genap
-4. jika angka modulus 2 tidak sama dengan nol,maka output yg dihasilkan ganjil
+3. jika angka modulus 2 sama dengan nol,maka tampilkan yg dihasilkan genap
+4. jika angka modulus 2 tidak sama dengan nol,maka tampilkan yg dihasilkan ganjil
 5. Selesai
 
 ## Flowchart
