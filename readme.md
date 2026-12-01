@@ -104,6 +104,10 @@ OPERATOR --> FINISH
 
 ```
 
+## Pseudocode
+
+### bilangan Genap dan Ganjil
+
 ```
 DECLARE angka : INTEGER
 START
