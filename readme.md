@@ -27,6 +27,6 @@
 6. hasil yang didapatkan merupakan luas lingkaran
 7. Untuk menghitung keliling gunakan rumus 2 kali 3.14 kali jari-jari atau dengan 2 kali 22/7 kali 3
 8. masukkan angka pada jari-jari contoh 3
-9. jadi 2 kali 3.14 kali 3 atau 2 xkali 22/7 kali 3 menghasilkan nilai 18.84
+9. jadi 2 kali 3.14 kali 3 atau 2 kali 22/7 kali 3 menghasilkan nilai 18.84
 10. hasil yang didapatkan merupakan keliling lingkaran
 11. selesai
