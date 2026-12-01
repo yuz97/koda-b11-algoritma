@@ -103,3 +103,20 @@ OPERATOR2 --> FINISH
 OPERATOR --> FINISH
 
 ```
+
+
+
+
+DECLARE angka : INTEGER
+DECLARE hasil : STRING
+
+START
+    INPUT angka
+
+    IF angka MOD 2 == 0 THEN
+        hasil "Bilangan Genap"
+    ELSE
+        hasil "Bilangan Ganjil"
+    ENDIF
+
+END
