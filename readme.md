@@ -150,3 +150,27 @@ OUTPUT "Keliling Lingkaran: ", keliling
 END
 
 ```
+
+# Pseudo code teh dan kopi
+
+```
+ DECLARE gelasA,GelasB,wadah : STRING
+
+START
+
+wadah <- "kosong"
+gelasA <- "teh"
+gelasB <- "kopi"
+
+
+wadah <- gelasA
+gelasA <- gelasB
+gelasB <- gelasA
+
+
+OUTPUT "isi gelas A kopi",gelasA
+OUTPUT "isi gelas B teh",gelasB
+
+END
+
+```
