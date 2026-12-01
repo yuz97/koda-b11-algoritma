@@ -20,7 +20,7 @@
 ## Algoritma Hitung Luas dan Keliling Lingkaran
 
 1. Mulai
-2. Untuk menghitung luas gunakan rumus 3.14 kali jari-jari kali jari-jari atau dengan 22/7 kali jari-jari kali jari-jari
+2. Untuk menghitung luas gunakan rumus 3.14 kali jari-jari kali jari-jari atau dengan 22/7 dikali jari-jari dan dikalikan lagi jari-jari
 3. jari-jari jadi bertindak sebagai masukan
 4. masukan angka pada jari-jari contoh 7
 5. jadi 3.14 kali 7 kali 7 menghasilkan nilai 153.86, atau 22/7 kali 7 kali 7 menghasilkan nilai 153.86
