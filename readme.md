@@ -30,3 +30,38 @@
 9. jadi 2 kali 3.14 kali 3 menghasilkan nilai 18.84
 10. hasil yang didapatkan merupakan keliling lingkaran
 11. selesai
+
+## Flowchart
+
+```mermaid
+
+ flowchart TD
+    START@{ shape: circle, label: "Start" }
+
+    INPUT@{ shape: rect, label: "input angka"}
+
+    OPERATOR@{ shape: diamond, label: "angka % 2 == 0 "}
+
+    BENAR@{shape : rect, label :"TRUE"}
+    SALAH@{shape : rect, label :"FALSE"}
+
+    GANJIL@{shape : rect, label :"GANJIL"}
+    GENAP@{shape : rect, label :"GENAP"}
+
+    FINISH@{shape : dbl-circ, label: "Finish"}
+
+
+START --> INPUT
+INPUT --> OPERATOR
+OPERATOR --> BENAR
+OPERATOR --> SALAH
+SALAH --> GANJIL
+BENAR --> GENAP
+GENAP --> FINISH
+
+
+
+
+
+
+```
