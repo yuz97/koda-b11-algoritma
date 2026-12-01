@@ -106,6 +106,7 @@ OPERATOR --> FINISH
 
 
 
+```
 
 DECLARE angka : INTEGER
 DECLARE hasil : STRING
@@ -120,3 +121,4 @@ START
     ENDIF
 
 END
+```
