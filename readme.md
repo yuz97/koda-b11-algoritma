@@ -44,16 +44,21 @@
 
 
 
+    TRUE@{shape : rect, label :"TRUE"}
+    FALSE@{shape : rect,S label :"FALSE"}
+
     GANJIL@{shape : lean-r, label :"GANJIL"}
-    GENAP@{shape : lean-r, label :"GENAP"}
+    GENAP@{shape : lean-r,S label :"GENAP"}
 
     FINISH@{shape : dbl-circ, label: "Finish"}
 
 
 START --> INPUT
 INPUT --> OPERATOR
-OPERATOR --> GENAP
-OPERATOR --> GANJIL
+OPERATOR --> TRUE
+OPERATOR --> FALSE
+TRUE --> GENAP
+FALSE --> GANJIL
 GENAP --> FINISH
 GANJIL --> FINISH
 
