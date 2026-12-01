@@ -154,7 +154,9 @@ END
 # Pseudo code teh dan kopi
 
 ```
-DECLARE gelasA,GelasB,wadah : STRING
+DECLARE gelasA : STRING
+DECLARE GelasB : STRING
+DECLARE wadah : STRING
 
 START
 
