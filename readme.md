@@ -160,7 +160,7 @@ DECLARE wadah : STRING
 
 START
 
-wadah <- "kosong"
+wadah <- ""
 gelasA <- "teh"
 gelasB <- "kopi"
 
