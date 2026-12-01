@@ -7,6 +7,53 @@
 5. Teh yang ada dalam wadah tumpahkan ke Gelas B
 6. Selesai
 
+## Flowchart teh dan kopi
+
+```mermaid
+flowchart LR
+
+START@{ shape : circle ,label : "Start" }
+WADAH@{ shape : hex ,label : "Wadah" }
+STEP1@{ shape : rect ,label : "A Ke C" }
+STEP2@{ shape : rect ,label : "B ke A " }
+STEP3@{ shape : rect ,label : "C ke B" }
+FINISH@{ shape : dbl-circ ,label : "Finish" }
+
+
+START-->WADAH
+WADAH-->STEP1
+STEP1-->STEP2
+STEP2-->STEP3
+STEP3-->FINISH
+
+```
+
+### Pseudocode teh dan kopi
+
+```
+DECLARE gelasA : STRING
+DECLARE GelasB : STRING
+DECLARE wadah : STRING
+
+START
+
+wadah <- ""
+gelasA <- "teh"
+gelasB <- "kopi"
+
+
+wadah <- gelasA
+gelasA <- gelasB
+gelasB <- wadah
+
+
+OUTPUT "isi gelas A kopi",gelasA
+OUTPUT "isi gelas B teh",gelasB
+
+END
+
+```
+
 ## Algoritma Menentukan Bilangan Ganjil dan Genap
 
 1. Mulai
@@ -154,34 +201,6 @@ ENDIF
 
 OUTPUT "Luas Lingkaran: ", luas
 OUTPUT "Keliling Lingkaran: ", keliling
-END
-
-```
-
-## Flowchart teh dan kopi
-
-### Pseudocode teh dan kopi
-
-```
-DECLARE gelasA : STRING
-DECLARE GelasB : STRING
-DECLARE wadah : STRING
-
-START
-
-wadah <- ""
-gelasA <- "teh"
-gelasB <- "kopi"
-
-
-wadah <- gelasA
-gelasA <- gelasB
-gelasB <- wadah
-
-
-OUTPUT "isi gelas A kopi",gelasA
-OUTPUT "isi gelas B teh",gelasB
-
 END
 
 ```
