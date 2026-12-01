@@ -57,6 +57,7 @@
     GANJIL@{shape : lean-r, label :"GANJIL"}
     GENAP@{shape : lean-r,S label :"GENAP"}
 
+
     FINISH@{shape : dbl-circ, label: "Finish"}
 
 
@@ -92,6 +93,7 @@ flowchart TD
     PROSES@{shape : diamond ,label : "r != 7" }
     OPERATOR@{ shape : rect, label : "3.14 x r x r" }
     OPERATOR2@{ shape :rect, label : "22/7 x r x r" }
+    OUTPUT@{ shape : lean-r, label : "hasil" }
     FINISH@{shape : dbl-circ, label : "finish" }
 
 
@@ -99,8 +101,10 @@ START-->INPUT
 INPUT-->PROSES
 PROSES--TRUE-->OPERATOR
 PROSES--FALSE-->OPERATOR2
-OPERATOR2 --> FINISH
-OPERATOR --> FINISH
+OPERATOR->HASIL
+OPERATOR2->HASIL
+HASIL --> FINISH
+HASIL --> FINISH
 
 ```
 
@@ -129,6 +133,7 @@ DECLARE
 r, luas, keliling : REAL
 
 START
+
 INPUT r
 
     IF r MOD 7 = 0 THEN
