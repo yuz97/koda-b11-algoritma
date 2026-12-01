@@ -93,16 +93,19 @@ flowchart TD
     PROSES@{shape : diamond ,label : "r != 7" }
     OPERATOR@{ shape : rect, label : "3.14 x r x r" }
     OPERATOR2@{ shape :rect, label : "22/7 x r x r" }
-    OUTPUT@{ shape : lean-r, label : "hasil" }
+    HASIL@{ shape : lean-r, label : "hasil" }
     FINISH@{shape : dbl-circ, label : "finish" }
 
 
 START-->INPUT
 INPUT-->PROSES
+
 PROSES--TRUE-->OPERATOR
 PROSES--FALSE-->OPERATOR2
+
 OPERATOR->HASIL
 OPERATOR2->HASIL
+
 HASIL --> FINISH
 HASIL --> FINISH
 
