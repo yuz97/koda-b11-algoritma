@@ -94,8 +94,7 @@ flowchart TD
     OPERATOR@{ shape : rect, label : "3.14 x r x r" }
     OPERATOR2@{ shape :rect, label : "22/7 x r x r" }
     HASIL@{ shape : lean-r, label : "hasil" }
-    FINISH@{shape : dbl-circ, label : "finish" }
-
+    FINISH@{ shape : dbl-circ, label : "finish" }
 
 START-->INPUT
 INPUT-->PROSES
@@ -103,11 +102,10 @@ INPUT-->PROSES
 PROSES--TRUE-->OPERATOR
 PROSES--FALSE-->OPERATOR2
 
-OPERATOR->HASIL
-OPERATOR2->HASIL
+OPERATOR-->HASIL
+OPERATOR2-->HASIL
+HASIL-->FINISH
 
-HASIL --> FINISH
-HASIL --> FINISH
 
 ```
 
