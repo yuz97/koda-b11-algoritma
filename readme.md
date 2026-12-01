@@ -122,3 +122,24 @@ START
 
 END
 ```
+
+### Menghitung Luas dan Keliling Lingkaran
+
+DECLARE
+r, luas, keliling : REAL
+
+START
+INPUT r
+
+    IF r MOD 7 = 0 THEN
+        luas     ← (22 / 7) * r * r
+        keliling ← 2 * (22 / 7) * r
+    ELSE
+        luas     ← 3.14 * r * r
+        keliling ← 2 * 3.14 * r
+    ENDIF
+
+    OUTPUT "Luas Lingkaran: ", luas
+    OUTPUT "Keliling Lingkaran: ", keliling
+
+END
