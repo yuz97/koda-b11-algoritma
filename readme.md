@@ -67,9 +67,39 @@ OPERATOR -- TRUE --> GENAP
 GENAP --> FINISH
 GANJIL --> FINISH
 
+```
+
+## Deskriptif
+
+1. Mulai
+2. masukkan jari-jari
+3. jika angka sama dengan 7,maka "phi" bernilai 22/7 kali jari-jari
+4. jika tidak,maka "phi" bernilai 3.14 kali jari-jari
+5. hasil hitung luas telah didapatkan
+6. jika jari-jari bernilai 7,maka "phi" bernilai 22/7
+7. selain itu ,maka "phi" bernilai 3.14
+8. hasil keliling lingkaran telah didapatkan
+9. Selesai
+
+## flowchart Hitung luas dan Keliling lingkaran
+
+```mermaid
+
+flowchart TD
+
+    START@{ shape : circle, label : "Start" }
+    INPUT@{ shape : lean-r, label : "r" }
+    PROSES@{shape : lean-r ,label : "r != 7" }
+    OPERATOR@{ shape : diamond, label : "3.14 x r x r" }
+    OPERATOR2@{ shape : diamond, label : "22/7 x r x r" }
+    FINISH@{shape : dbl-circ, label : "finish" }
 
 
-
-
+START-->INPUT
+INPUT-->PROSES
+PROSES--TRUE-->OPERATOR2
+PROSES--FALSE-->OPERATOR
+OPERATOR2 --> FINISH
+OPERATOR --> FINISH
 
 ```
