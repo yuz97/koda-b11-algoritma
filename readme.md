@@ -126,7 +126,7 @@ END
 ### Menghitung Luas dan Keliling Lingkaran
 
 DECLARE
-r, luas, keliling : DOUBLE
+r, luas, keliling : REAL
 
 START
 INPUT r
