@@ -89,16 +89,16 @@ flowchart TD
 
     START@{ shape : circle, label : "Start" }
     INPUT@{ shape : lean-r, label : "r" }
-    PROSES@{shape : lean-r ,label : "r != 7" }
-    OPERATOR@{ shape : diamond, label : "3.14 x r x r" }
-    OPERATOR2@{ shape : diamond, label : "22/7 x r x r" }
+    PROSES@{shape : diamond ,label : "r != 7" }
+    OPERATOR@{ shape : rect, label : "3.14 x r x r" }
+    OPERATOR2@{ shape :rect, label : "22/7 x r x r" }
     FINISH@{shape : dbl-circ, label : "finish" }
 
 
 START-->INPUT
 INPUT-->PROSES
-PROSES--TRUE-->OPERATOR2
-PROSES--FALSE-->OPERATOR
+PROSES--TRUE-->OPERATOR
+PROSES--FALSE-->OPERATOR2
 OPERATOR2 --> FINISH
 OPERATOR --> FINISH
 
