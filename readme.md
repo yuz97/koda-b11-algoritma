@@ -44,9 +44,6 @@
 
 
 
-    TRUE@{shape : rect, label :"TRUE"}
-    FALSE@{shape : rect,S label :"FALSE"}
-
     GANJIL@{shape : lean-r, label :"GANJIL"}
     GENAP@{shape : lean-r,S label :"GENAP"}
 
@@ -55,10 +52,8 @@
 
 START --> INPUT
 INPUT --> OPERATOR
-OPERATOR --> TRUE
-OPERATOR --> FALSE
-TRUE --> GENAP
-FALSE --> GANJIL
+OPERATOR -- TRUE --> GENAP
+OPERATOR --FALSE --> GANJIL
 GENAP --> FINISH
 GANJIL --> FINISH
 
