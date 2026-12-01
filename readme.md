@@ -151,7 +151,23 @@ END
 
 ```
 
-# Pseudo code teh dan kopi
+## Flowchart teh dan kopi
+
+```mermaid
+
+flowchart TD
+
+    START@{ shape : circle, label : "Start"}
+    WADAH@{ shape : diamond , label : "wadah" }
+    TEH@{ shape : lean-r , label : "teh"}
+    KOPI@ { shape : lean-r , label : "kopi"}
+    FINISH@{ shape : dbl-circ, label : "Finish"}
+
+
+
+```
+
+### Pseudocode teh dan kopi
 
 ```
 DECLARE gelasA : STRING
