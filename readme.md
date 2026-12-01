@@ -167,7 +167,7 @@ gelasB <- "kopi"
 
 wadah <- gelasA
 gelasA <- gelasB
-gelasB <- gelasA
+gelasB <- wadah
 
 
 OUTPUT "isi gelas A kopi",gelasA
