@@ -40,7 +40,7 @@
 
     INPUT@{ shape: lean-r, label: "angka"}
 
-    OPERATOR@{ shape: diamond, label: "% 2 == 0 "}
+    OPERATOR@{ shape: diamond, label: angka "% 2 == 0 "}
 
 
 
