@@ -82,7 +82,7 @@ GANJIL --> FINISH
 8. hasil keliling lingkaran telah didapatkan
 9. Selesai
 
-## flowchart Hitung luas dan Keliling lingkaran
+## Flowchart Hitung luas dan Keliling lingkaran
 
 ```mermaid
 
