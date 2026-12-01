@@ -40,10 +40,9 @@
 
     INPUT@{ shape: lean-r, label: "angka"}
 
-    OPERATOR@{ shape: diamond, label: "angka % 2 == 0 "}
+    OPERATOR@{ shape: diamond, label: "% 2 == 0 "}
 
-    BENAR@{shape : rect, label :"TRUE"}
-    SALAH@{shape : rect, label :"FALSE"}
+
 
     GANJIL@{shape : lean-r, label :"GANJIL"}
     GENAP@{shape : lean-r, label :"GENAP"}
@@ -53,10 +52,8 @@
 
 START --> INPUT
 INPUT --> OPERATOR
-OPERATOR --> BENAR
-OPERATOR --> SALAH
-SALAH --> GANJIL
-BENAR --> GENAP
+OPERATOR --> GENAP
+OPERATOR --> GANJIL
 GENAP --> FINISH
 
 
