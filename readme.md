@@ -20,13 +20,13 @@
 ## Algoritma Hitung Luas dan Keliling Lingkaran
 
 1. Mulai
-2. Untuk menghitung luas gunakan rumus 3.14 x r x r atau dengan 22/7 x r x r
-3. r merupakan jari-jari jadi bertindak sebagai masukan
+2. Untuk menghitung luas gunakan rumus 3.14 kali jari-jari kali jari-jari atau dengan 22/7 kali jari-jari kali jari-jari
+3. jari-jari jadi bertindak sebagai masukan
 4. masukan angka pada jari-jari contoh 7
-5. jadi 3.14 x 7 x 7 atau 22/7 x 7 x 7 menghasilkan nilai atau hasil 153,86
+5. jadi 3.14 kali 7 kali 7 atau 22/7 kali 7 kali 7 menghasilkan nilai atau hasil 153,86
 6. hasil yang didapatkan merupakan luas lingkaran
-7. Untuk menghitung keliling gunakan rumus 2 x 3.14 x r atau dengan 2 x 22/7 x 3
+7. Untuk menghitung keliling gunakan rumus 2 kali 3.14 kali jari-jari atau dengan 2 kali 22/7 kali 3
 8. masukkan angka pada jari-jari contoh 3
-9. jadi 2 x 3.14 x 3 atau 2 x 22/7 x3 menghasilkan nilai 18.84
+9. jadi 2 kali 3.14 kali 3 atau 2 xkali 22/7 kali 3 menghasilkan nilai 18.84
 10. hasil yang didapatkan merupakan keliling lingkaran
 11. selesai
