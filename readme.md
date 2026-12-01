@@ -38,7 +38,7 @@
  flowchart TD
     START@{ shape: circle, label: "Start" }
 
-    INPUT@{ shape: lean-r, label: "input angka"}
+    INPUT@{ shape: lean-r, label: "angka"}
 
     OPERATOR@{ shape: diamond, label: "angka % 2 == 0 "}
 
