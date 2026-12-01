@@ -11,5 +11,8 @@
 
 1. Mulai
 2. Untuk memisahkan bilangan ganjil dan genap jika pembagian habis dibagi dengan angka 2
-3. jika tidak habis dibagi angka 2 berarti ganjil
-4. selesai
+3. masukkan angka pertama bagi dengan angka 2 maka akan menghasilkan nilai 0 berarti genap
+4. jika habis dibagi 2 (sisa 0),disebut genap 2:2 = 1,sisa =0
+5. jika angka pertama dibagi dengan angka 2 angka tidak habis dibagi 0 bernilai ganjil
+6. jika tidak habis dibagi 2 (sisa 0),disebut genap 3:2 = 1.5,sisa= ada sisa 0.5
+7. selesai
