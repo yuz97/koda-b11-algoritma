@@ -112,6 +112,7 @@ DECLARE angka : INTEGER
 
 START
     INPUT angka
+    OUTPUT masukkan angka
 
     IF angka MOD 2 == 0 THEN
         OUTPUT "Bilangan Genap"
