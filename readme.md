@@ -38,12 +38,12 @@
  flowchart TD
     START@{ shape: circle, label: "Start" }
 
-    INPUT@{ shape: rect, label: "input angka"}
+    INPUT@{ shape: lean-r, label: "input angka"}
 
     OPERATOR@{ shape: diamond, label: "angka % 2 == 0 "}
 
-    BENAR@{shape : rect, label :"TRUE"}
-    SALAH@{shape : rect, label :"FALSE"}
+    BENAR@{shape : lean-r, label :"TRUE"}
+    SALAH@{shape : lean-r, label :"FALSE"}
 
     GANJIL@{shape : rect, label :"GANJIL"}
     GENAP@{shape : rect, label :"GENAP"}
